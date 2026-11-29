@@ -504,9 +504,3 @@ Smart_City_Traffic_Prediction/
 ├── requirements.txt
 └── README.md
 ```
-
-> **Before submission/publication:** add the real team details,
-> supervisor, course, screenshots, final dependency file and any
-> required institutional formatting. Do not upload large raw taxi
-> Parquet files or virtual-environment folders to GitHub unless
-> specifically required.
