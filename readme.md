@@ -10,18 +10,11 @@
                                       Intelligence System Using Machine
                                       Learning and Local LLM
 
-  Course / Department                 \[Add course and department\]
+  Course / Department                 Computer Science
 
-  University                          \[Add university name\]
+  University                          Multan University of Science and Technology
 
-  Team Members                        \[Add both team members and
-                                      registration numbers\]
-
-  Supervisor                          \[Add supervisor name\]
-
-  Submission Date                     \[Add submission date\]
-  -----------------------------------------------------------------------
-
+  Name                                Mudasir Manzoor
 ------------------------------------------------------------------------
 
 ## Abstract
