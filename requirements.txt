@@ -1,0 +1,27 @@
+# Smart City Traffic Demand Prediction - Python dependencies
+# Install with: python -m pip install -r requirements.txt
+
+# Data processing and numerical computing
+pandas
+numpy
+pyarrow
+
+# Machine learning and model persistence
+scikit-learn
+joblib
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+requests
+
+# Dashboard and visualizations
+streamlit
+plotly
+matplotlib
+seaborn
+
+# Notebook support for EDA and model development
+jupyter
+ipykernel
